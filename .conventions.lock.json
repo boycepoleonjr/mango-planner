@@ -2,18 +2,18 @@
   "files": {
     ".claude/skills/dependency-update/SKILL.md": "4bafcf9e0850a31b",
     ".claude/skills/fix-with-regression-tests/SKILL.md": "348b4366f1c1dbcb",
-    ".claude/skills/open-pr/SKILL.md": "6e4693febb68f3c6",
-    ".github/dependabot.yml": "b596d9d4ee6587c2",
-    ".github/pull_request_template.md": "7789529ca1c3820e",
-    ".github/workflows/ai-attribution-check.yml": "5f48e97069d7c4b7",
-    ".github/workflows/ai-attribution-scrub.yml": "0b6aa30fb8e117ed",
-    ".github/workflows/claude-code-review.yml": "0d393edcce4d4c11",
-    ".github/workflows/conventions-check.yml": "8833f6462a64455f",
-    ".github/workflows/conventions-sync-check.yml": "a1777a3d9152ea38",
-    ".github/workflows/deploy-secrets-lint.yml": "2b9b53a7ef7a8b07",
-    "AGENTS.md": "50fc56964b01461f",
+    ".claude/skills/open-pr/SKILL.md": "3d52d1dbdc97b78b",
+    ".github/dependabot.yml": "5f1688b90af590fa",
+    ".github/pull_request_template.md": "cd224eb822cc75e4",
+    ".github/workflows/ai-attribution-check.yml": "9afe3470b89cd9f2",
+    ".github/workflows/ai-attribution-scrub.yml": "ae3959237cd22a88",
+    ".github/workflows/claude-code-review.yml": "826aa969bb1a2721",
+    ".github/workflows/conventions-check.yml": "ef40ecd78201604f",
+    ".github/workflows/conventions-sync-check.yml": "a2cef718bf43166d",
+    ".github/workflows/deploy-secrets-lint.yml": "e9ca36c7737ab64b",
+    "AGENTS.md": "0494e4507abe0baa",
     "CLAUDE.md": "5288a96a7600cdf8"
   },
   "profile": "node-worker",
-  "version": "1.10.0"
+  "version": "1.11.1"
 }

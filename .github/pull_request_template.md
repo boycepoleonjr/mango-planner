@@ -1,4 +1,4 @@
-<!-- Synced from boycepoleonjr/conventions v1.10.0. Edit there, not here. -->
+<!-- Synced from boycepoleonjr/conventions v1.11.1. Edit there, not here. -->
 
 ## What
 
