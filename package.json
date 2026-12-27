@@ -14,7 +14,7 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "lucide-react": "^1.94.0",
+    "lucide-react": "^1.96.0",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
@@ -30,7 +30,7 @@
     "tailwindcss": "^4",
     "typescript": "^6",
     "vitest": "^5.1.2",
-    "wrangler": "4.176.0"
+    "wrangler": "4.177.0"
   },
   "packageManager": "pnpm@10.33.0"
 }
